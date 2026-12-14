@@ -5,7 +5,7 @@
    Quy tắc: không thêm thành tích/kỹ năng chưa được chủ hồ sơ xác nhận.
    ========================================================================== */
 window.NQV_CONTENT = {
-  portfolio: { url: 'https://vinhbizpsu.github.io/', updated: '2026-11-26' },
+  portfolio: { url: 'https://vinhbizpsu.github.io/', updated: '2026-12-14' },
   person: {
     name: { vi: 'Nguyễn Quốc Vinh', en: 'Nguyen Quoc Vinh' },
     // Đã đồng ý công khai; cân nhắc lại quyền riêng tư trước khi phát hành (bước 8–9).
